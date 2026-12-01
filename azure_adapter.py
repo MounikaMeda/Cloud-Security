@@ -119,6 +119,8 @@ def apply_policy(policy, dry_run=None, fail_verify=False):
            "status": None, "detail": "", "dry_run": dry,
            "started_at": started.strftime(TS), "finished_at": None, "duration_ms": None}
 
+    res["detected_at"] = policy.get("detected_at")
+
     def finish(status, detail):
         res.update(status=status, detail=detail,
                    finished_at=now().strftime(TS),
