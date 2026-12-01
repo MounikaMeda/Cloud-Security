@@ -1,0 +1,5 @@
+.env
+.venv/
+snapshots/
+azure_audit.jsonl
+__pycache__/
